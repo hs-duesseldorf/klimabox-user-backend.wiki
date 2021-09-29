@@ -1,5 +1,3 @@
-# README
-
 ### Ruby und Rails Installation
 Für die Installation kann folgender Guide genutzt werden.
 https://gorails.com/setup/osx/10.15-catalina
