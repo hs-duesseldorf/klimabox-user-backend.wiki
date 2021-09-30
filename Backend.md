@@ -5,7 +5,7 @@ Aufgabe des eigenen User-Backend ist es dass durch einen Admin die Daten der Use
 ![Alt text](KlimaboxDBSchema.png "Schema")
 
 ### Controller
-Die Controller für das Admin Backend befinden sich in dem Namespace Backend und erben jeweils von dem BaseController in diesem Namespace.
+Die Controller für das Admin Backend befinden sich in dem Namespace ```backend``` und erben jeweils von dem BaseController in diesem Namespace.
 
 ### Route
 Alle Routen für das Admin Backend befinden sich in dem Namespace ```backend```

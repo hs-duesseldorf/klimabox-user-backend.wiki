@@ -44,8 +44,6 @@ localhost:3000/letter_opener
 ### Git Regeln
 Neuer Branch von Main abzweigen. Name des Branches: `feature/$name`. Pull/Merge Request stellen und dann wieder in Main mergen.
 
-### Postman
-Tool zum ansteueren der API. https://www.postman.com/downloads/
 
 ### Zugangsdaten
 Benötigte Zugangsdaten zu E-Mail Postfach, API Schlüssel etc. sollen in Zukunft in den secrets.yml.enc file liegen.
