@@ -47,5 +47,10 @@ Neuer Branch von Main abzweigen. Name des Branches: `feature/$name`. Pull/Merge 
 ### Postman
 Tool zum ansteueren der API. https://www.postman.com/downloads/
 
+### Zugangsdaten
+Benötigte Zugangsdaten zu E-Mail Postfach, API Schlüssel etc. sollen in Zukunft in den secrets.yml.enc file liegen.
+
+https://blog.engineyard.com/rails-encrypted-credentials-on-rails-5.2
+
 
 
